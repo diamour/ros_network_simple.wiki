@@ -1,7 +1,7 @@
 Instruction to this small project:
 
 You need:
-1.two computers: 1 computer as robot which running the roscore, 1 computer as the remote pc which giving the commend to the robot via wifi.(following we call the PC1 always robot, and PC2 always PC)
+1.two computers: 1 computer as robot which running the roscore, 1 computer as the remote pc which giving the commend to the robot via wifi.(following we call the PC1 always robot, and PC2 always PC)\n
 2.a net-router,a arduino and a neoPixel led.
 
 The Function of the project:
